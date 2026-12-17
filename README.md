@@ -2,6 +2,8 @@
 
 Receive mail in applications you control using the [TempMail.here v1 API](https://tempmail.here/docs/). The synchronous client uses Java 17+, the JDK HTTP client and Jackson.
 
+[TempMail.here](https://tempmail.here/) · [Developer Center](https://tempmail.here/docs/)
+
 ## Install from source
 
 From this checkout, run `mvn clean install` with Maven 3.9+ and JDK 17+. This installs the SDK into your local Maven repository. Add the following dependency to your application's pom.xml.
